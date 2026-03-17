@@ -1,0 +1,31 @@
+@use "sass:math";
+
+@function rem-calc($size) {
+  @return (math.div($size, 16)) * 1rem;
+}
+
+// Font settings
+$font-family-base: "Open Sans", sans-serif;
+
+$line-height-base: 1.5;
+
+$font-weight-normal: 400;
+$font-weight-bold: 700;
+
+$breakpoint-laptop-m: 1024px;
+$breakpoint-tablet: 768px;
+$breakpoint-mobile-l: 425px;
+
+// Size settings
+$gutter-base: rem-calc(30);
+
+$gap-20: 20px;
+
+$padding-50: 50px;
+
+// Color settings
+$text-color-base: #000;
+$text-color-primary: #fff;
+$text-color-secondary: #454545;
+
+$background-color-base: #fff;

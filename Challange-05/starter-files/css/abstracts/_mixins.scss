@@ -1,0 +1,38 @@
+@use "./variables" as var;
+@use "sass:math";
+
+// RESPONSIVE LAPTOP FIRST DESIGN MIXINS
+@mixin laptop-m-styles {
+  @media screen and (max-width: var.$breakpoint-laptop-m) {
+    @content;
+  }
+}
+
+@mixin tablet-styles {
+  @media screen and (max-width: var.$breakpoint-tablet) {
+    @content;
+  }
+}
+
+@mixin mobile-l-styles {
+  @media screen and (max-width: var.$breakpoint-mobile-l) {
+    @content;
+  }
+}
+
+%section-padding {
+  padding-block: var.$gutter-base * 2;
+  @include tablet-styles {
+    padding-block: var.$gutter-base;
+  }
+}
+
+%wrap {
+  width: 80%;
+  margin-inline: auto;
+
+  @include tablet-styles {
+    width: 100%;
+    padding-inline: math.div(var.$gutter-base, 2);
+  }
+}
