@@ -1,0 +1,190 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Arial", sans-serif;
+  background-color: #f4f4f4;
+  color: #333;
+  font-size: 20px;
+  padding-bottom: 53px;
+}
+
+h1,
+h2,
+h3,
+p,
+ul,
+ol {
+  margin-top: 0;
+}
+
+h1 {
+  font-size: 50px;
+}
+
+h2 {
+  font-size: 40px;
+}
+
+h3 {
+  font-size: 28px;
+}
+
+p {
+  font-size: 20px;
+}
+
+img {
+  width: 100%;
+}
+
+.wrapper-80 {
+  width: 80%;
+  margin-inline: auto;
+}
+
+.wrapper-50 {
+  width: 50%;
+  margin-inline: auto;
+}
+
+.padding-60 {
+  padding-block: 60px;
+}
+
+.bc-white {
+  background-color: white;
+}
+
+header {
+  height: 100vh;
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url(./images/banner.jpg);
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+.absolute {
+  color: white;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+}
+
+.button {
+  font-size: 20px;
+  font-weight: bold;
+  color: white;
+  background-color: #ff6f61;
+  padding-inline: 20px;
+  padding-block: 10px;
+  border: none;
+  border-radius: 5px;
+  transition: background-color 0.2s ease-in-out;
+}
+
+.button:hover {
+  background-color: #e64536;
+  cursor: pointer;
+}
+
+.classes {
+  font-size: 0;
+  margin-right: -20px;
+  margin-bottom: -20px;
+}
+
+.class-card {
+  border: none;
+  border-radius: 5px;
+  width: calc(50% - 20px);
+  padding: 15px;
+  background-color: white;
+  display: flex;
+  font-size: 20px;
+  margin-right: 20px;
+  margin-bottom: 20px;
+}
+
+.card-head {
+  position: relative;
+}
+
+.ch-label {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background-color: white;
+  color: #ff6f61;
+  padding: 20px;
+  transform: translate(-10px, -10px);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  text-align: left;
+  border-bottom: 1px solid gray;
+  padding-block: 10px;
+}
+th {
+  font-weight: bold;
+}
+
+.form {
+  color: white;
+  background-color: #333333;
+  padding: 25px;
+  border: none;
+  border-radius: 5px;
+}
+
+label {
+  display: block;
+  padding: 10px;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+}
+
+textarea {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+}
+
+input:focus {
+  outline: 2px solid #e64536;
+  transition: 0.2s ease-in-out;
+}
+
+textarea:focus {
+  outline: 2px solid #e64536;
+  transition: 0.2s ease-in-out;
+}
+
+footer {
+  text-align: center;
+  color: white;
+  background-color: #ff6f61;
+  padding-block: 15px;
+  position: fixed;
+  bottom: 0%;
+  left: 0%;
+  right: 0%;
+}
+
+footer p {
+  margin-bottom: 0;
+}
