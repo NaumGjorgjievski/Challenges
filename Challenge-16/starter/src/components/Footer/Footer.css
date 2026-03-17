@@ -1,0 +1,13 @@
+.footer {
+  padding: 40px;
+  text-align: center;
+  background-color: #f1f1f1;
+  color: white;
+  display: block;
+}
+
+a {
+  display: block;
+  text-decoration: none;
+  color: orange;
+}
