@@ -1,0 +1,146 @@
+.navbar .active {
+  border-left: 2px solid white;
+}
+
+img {
+  max-height: none !important;
+  object-fit: cover;
+}
+
+.custom-carousel {
+  height: 75vh;
+}
+
+.custom-carousel .carousel-inner,
+.custom-carousel .carousel-item {
+  height: 100%;
+}
+
+.custom-carousel .carousel-item img {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+  object-position: top;
+  display: block;
+}
+
+.custom-carousel .carousel-caption {
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  right: auto;
+  padding-bottom: 0;
+}
+
+.txtcenter {
+  text-align: center;
+  justify-content: center;
+}
+
+.right-caption {
+  left: auto !important;
+  right: 10% !important;
+  text-align: right !important;
+}
+
+.btn-outline-danger {
+  width: 40%;
+}
+
+h1 {
+  font-size: 2rem;
+}
+
+.parallax {
+  background-attachment: fixed;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: 200px;
+  position: relative;
+}
+
+.parallax-caption-md {
+  position: absolute;
+  color: #fff;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.parallax-caption h3 {
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+.parallax-caption p {
+  font-size: 1.2rem;
+}
+
+.parallax-1 {
+  background-image: url(./Images/lights.jpg);
+  top: 0;
+  left: 0;
+}
+
+.parallax-2 {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)),
+    url(./Images/media.jpg);
+}
+
+.parallax-3 {
+  background-image: url("https://picsum.photos/id/1025/1200/800");
+}
+
+@media (min-width: 992px) {
+  .w-lg-75 {
+    width: 75% !important;
+  }
+}
+
+/* About us */
+header {
+  background-image: url(./Images/image1.jpg);
+  height: 75vh;
+  background-attachment: fixed;
+}
+
+.image-overlap {
+  margin-top: -50px;
+}
+
+@media (max-width: 992px) {
+  .image-overlap {
+    margin-top: -100px;
+  }
+}
+
+@media (max-width: 767px) {
+  .image-overlap {
+    display: none;
+  }
+}
+
+.accordion-item {
+  background-color: #2d2d2d;
+  color: white;
+  border: none;
+}
+
+.accordion-button {
+  background-color: #2d2d2d;
+  color: white;
+}
+
+.accordion-button:not(.collapsed) {
+  background-color: #2d2d2d;
+  color: white;
+}
+
+.accordion-button::after {
+  display: none;
+}
+
+.accordion-button:focus {
+  box-shadow: none;
+  outline: none;
+}
