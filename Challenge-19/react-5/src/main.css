@@ -1,0 +1,96 @@
+body {
+  box-sizing: border-box;
+  margin-inline: auto 0;
+  padding-inline: 50px;
+}
+
+.welcome-page {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+}
+
+.login-button {
+  width: 100%;
+  padding: 20px;
+  border-radius: 5px;
+  border-color: lightblue;
+  color: lightblue;
+  background-color: azure;
+}
+
+.navbar-styles {
+  height: 100px;
+  background-color: #0d6efd;
+  align-items: center;
+  justify-content: space-between;
+  display: flex;
+  padding-inline: 30px;
+}
+
+.fa-dumbbell {
+  color: white;
+}
+.fa-plus {
+  color: white;
+}
+
+.logout-button {
+  background-color: transparent;
+  color: white;
+  border: none;
+  font-size: 30px;
+}
+
+.add-workout {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  margin-top: 100px;
+}
+
+.workout-type {
+  padding: 10px;
+  select {
+    padding: 20px;
+    width: 40%;
+  }
+}
+.workout-duration {
+  padding: 10px;
+  input {
+    padding: 20px;
+    width: 40%;
+  }
+}
+.workout-intensity {
+  padding: 10px;
+  select {
+    padding: 20px;
+    width: 40%;
+  }
+}
+
+.add-button {
+  padding: 10px;
+  button {
+    padding: 20px;
+    width: 40%;
+    color: white;
+    background-color: #0d6efd;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+  }
+}
+
+.workout-list {
+  padding-top: 20px;
+  border-bottom: 2px solid black;
+}
+
+.all-workouts {
+  padding: 30px;
+}
