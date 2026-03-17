@@ -1,0 +1,125 @@
+* {
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  margin: 0;
+  background-color: #f8f8f8;
+}
+
+img {
+  max-width: 100%;
+}
+
+.text-align {
+  text-align: center;
+}
+
+header {
+  background-color: #333333;
+  padding-bottom: 50px;
+}
+
+h1 {
+  color: white;
+}
+
+h2 {
+  font-size: 30px;
+  margin-top: 0;
+}
+
+.section-1 a {
+  color: #caca0b;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.search input {
+  padding: 10px 5px;
+  width: 300px;
+  border-radius: 5px;
+  margin-bottom: 5px;
+}
+
+.search button {
+  padding: 10px 5px;
+  width: 300px;
+  border-radius: 5px;
+  border: none;
+  cursor: pointer;
+  background-color: #cccccc;
+  color: white;
+}
+
+.search button:hover {
+  background-color: grey;
+}
+
+.section-1 {
+  margin: 50px 10%;
+  padding: 20px;
+  border: none;
+  border-radius: 20px;
+  background-color: white;
+}
+
+.section-1 button {
+  background-color: #333333;
+  color: white;
+  border: none;
+  border-radius: 5px;
+}
+
+.section-1 button:hover {
+  background-color: grey;
+  cursor: pointer;
+}
+
+footer {
+  background-color: #333333;
+  padding: 50px;
+  color: white;
+}
+
+footer a:not(:last-child) {
+  margin-right: 20px;
+}
+
+.padding {
+  padding-top: 30px;
+}
+
+.section-2 {
+  margin-inline: 10%;
+}
+
+.quote {
+  font-weight: light;
+  font-size: 30px;
+  margin-inline: 0px;
+}
+.block a {
+  color: #caca0b;
+}
+
+.block {
+  margin-left: 15px;
+}
+
+.like button {
+  font-size: 30px;
+  padding: 20px;
+  border: none;
+  background-color: inherit;
+}
+
+.like button:hover {
+  cursor: pointer;
+  color: #caca0b;
+}
+
+.font {
+  font-size: 20px;
+}
